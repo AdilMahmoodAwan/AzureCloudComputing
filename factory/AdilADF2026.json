@@ -1,0 +1,15 @@
+{
+	"name": "AdilADF2026",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "southcentralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "311517b8-3b2f-49b2-859e-fdcf3c45e7f7",
+		"tenantId": "0033f411-8d5f-4d26-8407-fa27f820c5be"
+	}
+}
